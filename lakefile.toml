@@ -1,0 +1,22 @@
+name = "putnam2025"
+version = "0.1.0"
+keywords = ["math"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.28.0-rc1"
+
+[[lean_lib]]
+name = "Putnam2025"
+srcDir = "Putnam2025"
+globs = ["putnam_2025_a1", "putnam_2025_a2", "putnam_2025_a3", "putnam_2025_a4", "putnam_2025_a5", "putnam_2025_a6", "putnam_2025_b1", "putnam_2025_b2", "putnam_2025_b3", "putnam_2025_b4", "putnam_2025_b5", "putnam_2025_b6"]
+
+[[lean_lib]]
+name = "PutnamBench"
+srcDir = "PutnamBench"
+globs = ["PutnamBench", "A1", "A2", "A3", "A4", "A5", "A6", "B1", "B2", "B3", "B4", "B5", "B6"]
